@@ -1,0 +1,350 @@
+[
+  {
+    "id": "greenhouse:4100001",
+    "title": "Senior Salesforce Architect",
+    "company": "Contoso Cloud",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/contoso/jobs/4100001",
+    "apply_url": "https://job-boards.greenhouse.io/contoso/jobs/4100001",
+    "board": "greenhouse:contoso",
+    "text": "Own the Salesforce architecture for Sales Cloud and Service Cloud. Apex, LWC, Flow, SOQL, Platform Events and MuleSoft integration. Help design Agentforce agents grounded in Data Cloud. This role is remote. Base pay $165,000 - $205,000.",
+    "source": "watchlist",
+    "status": "queued",
+    "discovered": "2026-11-20T10:15:00.000Z",
+    "score": 100,
+    "band": "strong",
+    "why": "12/14 skills (Salesforce, Apex, LWC, Flow, SOQL, Agentforce); 4 matching facts; seniority match; remote",
+    "matched_skills": [
+      "Salesforce",
+      "Apex",
+      "LWC",
+      "Flow",
+      "SOQL",
+      "Agentforce",
+      "Data Cloud",
+      "Sales Cloud",
+      "Service Cloud",
+      "Integration",
+      "MuleSoft",
+      "Platform Events"
+    ],
+    "lead_with": [
+      "F1",
+      "F2",
+      "F4",
+      "F7"
+    ],
+    "missing": [],
+    "scored_by": "deterministic",
+    "scored": "2026-11-20T10:15:00.000Z",
+    "verified": {
+      "ok": true,
+      "why": "live on greenhouse:contoso",
+      "at": "2026-11-20T10:15:00.000Z"
+    },
+    "queued": "2026-11-20T10:15:00.000Z"
+  },
+  {
+    "id": "greenhouse:4100002",
+    "title": "Agentforce Technical Architect",
+    "company": "Contoso Cloud",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/contoso/jobs/4100002",
+    "apply_url": "https://job-boards.greenhouse.io/contoso/jobs/4100002",
+    "board": "greenhouse:contoso",
+    "text": "Design Agentforce service agents with guarded actions, Prompt Builder templates and Data Cloud grounding. Apex and Flow. Experience Cloud a plus. $170K-$210K.",
+    "source": "watchlist",
+    "status": "applied",
+    "discovered": "2026-11-14T10:15:00.000Z",
+    "score": 75,
+    "band": "strong",
+    "why": "5/14 skills (Apex, Flow, Agentforce, Data Cloud, Experience Cloud); 3 matching facts; seniority 1 level(s) off; remote",
+    "matched_skills": [
+      "Apex",
+      "Flow",
+      "Agentforce",
+      "Data Cloud",
+      "Experience Cloud"
+    ],
+    "lead_with": [
+      "F1",
+      "F2",
+      "F5"
+    ],
+    "missing": [
+      "Prompt Builder"
+    ],
+    "scored_by": "deterministic",
+    "scored": "2026-11-14T10:15:00.000Z",
+    "verified": {
+      "ok": true,
+      "why": "live on greenhouse:contoso",
+      "at": "2026-11-14T10:15:00.000Z"
+    },
+    "queued": "2026-11-14T10:15:00.000Z",
+    "applied": "2026-11-15T10:15:00.000Z"
+  },
+  {
+    "id": "lever:5a1b2c3d-0000-4000-8000-000000000001",
+    "title": "Salesforce Solution Architect",
+    "company": "Fabrikam Labs",
+    "location": "Remote · remote",
+    "url": "https://jobs.lever.co/fabrikam/5a1b2c3d-0000-4000-8000-000000000001",
+    "apply_url": "https://jobs.lever.co/fabrikam/5a1b2c3d-0000-4000-8000-000000000001",
+    "board": "lever:fabrikam",
+    "text": "Lead Service Cloud and Experience Cloud designs for support teams. CPQ and Revenue Cloud experience helpful. Integration with MuleSoft. $160,000 - $190,000. We accept a maximum of 2 applications within 6 months per candidate.",
+    "source": "watchlist",
+    "status": "applied",
+    "discovered": "2026-11-09T10:15:00.000Z",
+    "score": 70,
+    "band": "strong",
+    "why": "5/14 skills (Salesforce, Service Cloud, Experience Cloud, Integration, MuleSoft); 2 matching facts; seniority 1 level(s) off; remote",
+    "matched_skills": [
+      "Salesforce",
+      "Service Cloud",
+      "Experience Cloud",
+      "Integration",
+      "MuleSoft"
+    ],
+    "lead_with": [
+      "F1",
+      "F7"
+    ],
+    "missing": [
+      "Revenue Cloud",
+      "CPQ"
+    ],
+    "scored_by": "deterministic",
+    "scored": "2026-11-09T10:15:00.000Z",
+    "verified": {
+      "ok": true,
+      "why": "live on lever:fabrikam",
+      "at": "2026-11-09T10:15:00.000Z"
+    },
+    "queued": "2026-11-09T10:15:00.000Z",
+    "applied": "2026-11-10T10:15:00.000Z"
+  },
+  {
+    "id": "lever:5a1b2c3d-0000-4000-8000-000000000002",
+    "title": "Lead Salesforce Developer",
+    "company": "Fabrikam Labs",
+    "location": "Remote · remote",
+    "url": "https://jobs.lever.co/fabrikam/5a1b2c3d-0000-4000-8000-000000000002",
+    "apply_url": "https://jobs.lever.co/fabrikam/5a1b2c3d-0000-4000-8000-000000000002",
+    "board": "lever:fabrikam",
+    "text": "Apex, LWC, SOQL, Salesforce DX and Copado pipelines. Mentor a team of developers. $150,000 - $180,000. We accept a maximum of 2 applications within 6 months per candidate.",
+    "source": "watchlist",
+    "status": "held",
+    "discovered": "2026-11-21T10:15:00.000Z",
+    "score": 65,
+    "band": "fair",
+    "why": "5/14 skills (Salesforce, Apex, LWC, SOQL, Salesforce DX); 1 matching facts; seniority 1 level(s) off; remote",
+    "matched_skills": [
+      "Salesforce",
+      "Apex",
+      "LWC",
+      "SOQL",
+      "Salesforce DX"
+    ],
+    "lead_with": [
+      "F6"
+    ],
+    "missing": [
+      "Copado"
+    ],
+    "scored_by": "deterministic",
+    "scored": "2026-11-21T10:15:00.000Z",
+    "verified": {
+      "ok": true,
+      "why": "live on lever:fabrikam",
+      "at": "2026-11-21T10:15:00.000Z"
+    },
+    "held": "2026-11-21T10:15:00.000Z",
+    "reason": "limit: 2 applied or queued at Fabrikam Labs in 183 days (max 2, stated in the posting)"
+  },
+  {
+    "id": "ashby:9f8e7d6c-0000-4000-8000-000000000003",
+    "title": "CRM Architect, Business Systems",
+    "company": "Globex Systems",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/globex/9f8e7d6c-0000-4000-8000-000000000003",
+    "apply_url": "https://jobs.ashbyhq.com/globex/9f8e7d6c-0000-4000-8000-000000000003",
+    "board": "ashby:globex",
+    "text": "Own Salesforce Sales Cloud, Flow automation and integration with the billing platform. Tableau reporting. $175K - $215K.",
+    "source": "watchlist",
+    "status": "queued",
+    "discovered": "2026-11-21T16:15:00.000Z",
+    "score": 65,
+    "band": "fair",
+    "why": "4/14 skills (Salesforce, Flow, Sales Cloud, Integration); 2 matching facts; seniority 1 level(s) off; remote",
+    "matched_skills": [
+      "Salesforce",
+      "Flow",
+      "Sales Cloud",
+      "Integration"
+    ],
+    "lead_with": [
+      "F5",
+      "F7"
+    ],
+    "missing": [
+      "Tableau"
+    ],
+    "scored_by": "deterministic",
+    "scored": "2026-11-21T16:15:00.000Z",
+    "verified": {
+      "ok": true,
+      "why": "live on ashby:globex",
+      "at": "2026-11-21T16:15:00.000Z"
+    },
+    "queued": "2026-11-21T16:15:00.000Z"
+  },
+  {
+    "id": "greenhouse:4100003",
+    "title": "Salesforce Technical Architect <Field Service>",
+    "company": "Initech Partners",
+    "location": "Austin, TX (Hybrid)",
+    "url": "https://job-boards.greenhouse.io/initech/jobs/4100003",
+    "apply_url": "https://job-boards.greenhouse.io/initech/jobs/4100003",
+    "board": "greenhouse:initech",
+    "text": "Field Service and Service Cloud delivery for enterprise clients. Hybrid, 3 days in office. $140,000 - $170,000.",
+    "source": "watchlist",
+    "status": "filtered",
+    "discovered": "2026-11-18T10:15:00.000Z",
+    "filtered": "2026-11-18T10:15:00.000Z",
+    "reason": "location \"Austin, TX (Hybrid)\" outside location_include"
+  },
+  {
+    "id": "greenhouse:4100004",
+    "title": "Salesforce Marketing Cloud Developer",
+    "company": "Northwind Health",
+    "location": "Remote - US",
+    "url": "https://job-boards.greenhouse.io/northwind/jobs/4100004",
+    "apply_url": "https://job-boards.greenhouse.io/northwind/jobs/4100004",
+    "board": "greenhouse:northwind",
+    "text": "Build journeys and email content in Marketing Cloud with AMPscript and SQL. Health Cloud data a plus. $150,000 - $175,000.",
+    "source": "watchlist",
+    "status": "scored",
+    "discovered": "2026-11-19T10:15:00.000Z",
+    "score": 38,
+    "band": "weak",
+    "why": "1/14 skills (Salesforce); 0 matching facts; seniority 1 level(s) off; remote",
+    "matched_skills": [
+      "Salesforce"
+    ],
+    "lead_with": [],
+    "missing": [
+      "Marketing Cloud",
+      "Health Cloud"
+    ],
+    "scored_by": "deterministic",
+    "scored": "2026-11-19T10:15:00.000Z"
+  },
+  {
+    "id": "lever:5a1b2c3d-0000-4000-8000-000000000005",
+    "title": "Salesforce Integration Architect",
+    "company": "Fabrikam Labs",
+    "location": "Remote · remote",
+    "url": "https://jobs.lever.co/fabrikam/5a1b2c3d-0000-4000-8000-000000000005",
+    "apply_url": "https://jobs.lever.co/fabrikam/5a1b2c3d-0000-4000-8000-000000000005",
+    "board": "lever:fabrikam",
+    "text": "MuleSoft and Platform Events integration design across Sales Cloud. $165,000 - $195,000.",
+    "source": "watchlist",
+    "status": "applied",
+    "discovered": "2026-11-12T10:15:00.000Z",
+    "score": 70,
+    "band": "strong",
+    "why": "5/14 skills (Salesforce, Sales Cloud, Integration, MuleSoft, Platform Events); 2 matching facts; seniority 1 level(s) off; remote",
+    "matched_skills": [
+      "Salesforce",
+      "Sales Cloud",
+      "Integration",
+      "MuleSoft",
+      "Platform Events"
+    ],
+    "lead_with": [
+      "F4",
+      "F7"
+    ],
+    "missing": [],
+    "scored_by": "deterministic",
+    "scored": "2026-11-12T10:15:00.000Z",
+    "verified": {
+      "ok": true,
+      "why": "live on lever:fabrikam",
+      "at": "2026-11-12T10:15:00.000Z"
+    },
+    "queued": "2026-11-12T10:15:00.000Z",
+    "applied": "2026-11-13T10:15:00.000Z"
+  },
+  {
+    "id": "ashby:9f8e7d6c-0000-4000-8000-000000000004",
+    "title": "Salesforce Administrator",
+    "company": "Globex Systems",
+    "location": "Remote",
+    "url": "https://jobs.ashbyhq.com/globex/9f8e7d6c-0000-4000-8000-000000000004",
+    "apply_url": "https://jobs.ashbyhq.com/globex/9f8e7d6c-0000-4000-8000-000000000004",
+    "board": "ashby:globex",
+    "text": "Administer Sales Cloud users, Flow and reports. $95,000 - $120,000.",
+    "source": "watchlist",
+    "status": "filtered",
+    "discovered": "2026-11-19T10:15:00.000Z",
+    "filtered": "2026-11-19T10:15:00.000Z",
+    "reason": "posted pay tops out at $120,000, under the $150,000 floor"
+  },
+  {
+    "id": "greenhouse:4100005",
+    "title": "Salesforce Solutions Engineer",
+    "company": "Northwind Health",
+    "location": "Remote - United States",
+    "url": "https://job-boards.greenhouse.io/northwind/jobs/4100005",
+    "apply_url": "https://job-boards.greenhouse.io/northwind/jobs/4100005",
+    "board": "greenhouse:northwind",
+    "text": "Pre-sales demos of Service Cloud and Agentforce for healthcare buyers. Data Cloud and Einstein. $160K-$200K plus commission.",
+    "source": "watchlist",
+    "status": "skipped",
+    "discovered": "2026-11-17T10:15:00.000Z",
+    "score": 65,
+    "band": "fair",
+    "why": "4/14 skills (Salesforce, Agentforce, Data Cloud, Service Cloud); 2 matching facts; seniority 1 level(s) off; remote",
+    "matched_skills": [
+      "Salesforce",
+      "Agentforce",
+      "Data Cloud",
+      "Service Cloud"
+    ],
+    "lead_with": [
+      "F1",
+      "F2"
+    ],
+    "missing": [
+      "Einstein"
+    ],
+    "scored_by": "deterministic",
+    "scored": "2026-11-17T10:15:00.000Z",
+    "skipped": "2026-11-17T10:15:00.000Z",
+    "reason": "skipped by you"
+  },
+  {
+    "id": "manual:1",
+    "title": "Agentforce Architect",
+    "company": "Salesforce",
+    "url": "",
+    "apply_url": "",
+    "source": "manual",
+    "status": "applied",
+    "discovered": "2026-11-03T10:15:00.000Z",
+    "applied": "2026-11-03T10:15:00.000Z"
+  },
+  {
+    "id": "manual:2",
+    "title": "Data Cloud Architect",
+    "company": "Salesforce",
+    "url": "",
+    "apply_url": "",
+    "source": "manual",
+    "status": "applied",
+    "discovered": "2026-11-11T10:15:00.000Z",
+    "applied": "2026-11-11T10:15:00.000Z"
+  }
+]

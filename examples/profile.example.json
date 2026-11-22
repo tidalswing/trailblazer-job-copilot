@@ -1,0 +1,16 @@
+{
+  "_note": "Fictional person and employer, for the examples and tests. Copy to profile.local.json and make it yours.",
+  "name": "Alex Rivera",
+  "headline": "Salesforce Architect",
+  "seniority": "senior",
+  "skills": ["Salesforce", "Apex", "LWC", "Flow", "SOQL", "Agentforce", "Data Cloud", "Sales Cloud", "Service Cloud", "Experience Cloud", "Integration", "MuleSoft", "Salesforce DX", "Platform Events"],
+  "facts": [
+    { "id": "F1", "text": "Led a Service Cloud rollout for 400 support agents at Example Consulting Co., cutting average case handle time by 22%." },
+    { "id": "F2", "text": "Designed an Agentforce service agent with guarded actions that resolved 35% of chat sessions without a handoff." },
+    { "id": "F3", "text": "Built Apex and LWC components for a quoting flow used by 120 sales reps." },
+    { "id": "F4", "text": "Moved 6 legacy integrations to Platform Events and MuleSoft, removing nightly batch jobs." },
+    { "id": "F5", "text": "Unified customer profiles from 3 systems in Data Cloud to drive segmentation and agent grounding." },
+    { "id": "F6", "text": "Set up Salesforce DX source control and a review pipeline for a team of 8 developers." },
+    { "id": "F7", "text": "Holds Salesforce Application Architect and System Architect credentials; 9 years on the platform." }
+  ]
+}

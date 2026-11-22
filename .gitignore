@@ -1,0 +1,5 @@
+/data/
+*.local.json
+.env
+node_modules/
+dashboard.html

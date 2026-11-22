@@ -1,0 +1,10 @@
+{
+  "name": "trailblazer-job-copilot",
+  "version": "0.1.0",
+  "description": "Local, privacy-safe job-search copilot for Salesforce professionals. Finds and ranks roles from public job boards; you apply yourself.",
+  "type": "module",
+  "bin": { "copilot": "bin/copilot.mjs" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

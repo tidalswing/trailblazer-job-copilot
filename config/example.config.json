@@ -1,0 +1,26 @@
+{
+  "profile": "examples/profile.example.json",
+  "data_dir": "data",
+  "watchlist": [
+    "greenhouse:stripe",
+    "greenhouse:databricks",
+    "lever:spotify",
+    "ashby:notion",
+    "ashby:ramp"
+  ],
+  "company_names": { "databricks": "Databricks" },
+  "keywords": ["Salesforce", "Agentforce", "CRM", "Business Systems", "Technical Architect"],
+  "title_exclude": ["\\bintern\\b", "\\bjunior\\b", "recruit", "account executive", "sales development"],
+  "location_include": ["United States", "\\bUSA?\\b", "Remote", "North America"],
+  "remote": "remote_only",
+  "pay_floor": 150000,
+  "min_score": 55,
+  "default_limit": "3/30",
+  "company_limits": {
+    "_comment": "max/days. Salesforce's own job postings state a limit of 3 applications within 12 months; a limit written in a posting is also picked up automatically.",
+    "Salesforce": "3/365"
+  },
+  "auto_run_minutes": 60,
+  "port": 8762,
+  "timezone": ""
+}
