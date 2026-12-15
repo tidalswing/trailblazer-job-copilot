@@ -4,7 +4,7 @@
 
 A local job-search copilot for Salesforce professionals. It reads the public job
 boards of employers you choose, keeps the roles that fit your rules, scores
-them against your own skills and facts, checks that each posting is real and
+them against your own skills and facts, checks postings against the employer’s public ATS board and
 that you are not over the employer's application limit, and queues them. Then
 you apply on the employer's site yourself and mark the role as applied.
 
@@ -26,7 +26,7 @@ Node.js 20 or later. No dependencies, no API keys, no account.
 ## Quickstart
 
 ```sh
-git clone <this repo> && cd trailblazer-job-copilot
+git clone https://github.com/tidalswing/trailblazer-job-copilot.git && cd trailblazer-job-copilot
 npm test
 
 # Look at the command center with the fictional sample data
@@ -40,8 +40,8 @@ cp examples/profile.example.json profile.local.json
 #   edit the watchlist, keywords, pay floor and remote rule
 #   in profile.local.json list your skills and your facts (F1, F2, ...)
 
-node bin/copilot.mjs run                   # discover, filter, score, verify, queue
-node bin/copilot.mjs serve                 # live command center on http://127.0.0.1:8762
+node bin/copilot.mjs run --config config.local.json  # discover, filter, score, verify, queue
+node bin/copilot.mjs serve --config config.local.json # live command center on http://127.0.0.1:8762
 ```
 
 Run everything from the repository root. Paths in the config resolve from there.
@@ -193,3 +193,5 @@ is no button that applies to a job.
 ## License
 
 MIT. See LICENSE.
+
+Explore the [Tidal Swing open-source library](https://github.com/tidalswing).
