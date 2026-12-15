@@ -1,3 +1,5 @@
+<img src=".github/branding/tidal-swing-wave.png" alt="Tidal Swing wave" width="80" height="80">
+
 # trailblazer-job-copilot
 
 A local job-search copilot for Salesforce professionals. It reads the public job
