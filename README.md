@@ -190,6 +190,10 @@ is no button that applies to a job.
 - The store is one JSON file per kind. It is fine for thousands of roles, not
   for millions, and it is not safe for two writers at once.
 
+## How it fits with Quotient
+
+This is a standalone personal job-search tool, separate from [Quotient](https://quotient.technology/)’s paid business workflows. It needs no Quotient account or integration, and you apply directly on the employer’s site.
+
 ## License
 
 MIT. See LICENSE.
